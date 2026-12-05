@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outils DB Multi — politique de confidentialité</title>
+<style>
+  /* Couleurs : CHARTE-COULEURS-EXTENSIONS.md */
+  :root {
+    color-scheme: light;
+    --paper: #fbfbfa; --panel: #ffffff; --ink: #1d1e1c; --ink-soft: #6b6f72;
+    --line: #e4e6e7; --accent: #1780b4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --paper: #15181a; --panel: #1c2023; --ink: #eceeed; --ink-soft: #99a1a6;
+      --line: #2a3033; --accent: #4fb8ea;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+         font: 15px/1.6 Inter, ui-sans-serif, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px 14px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+  /* L'accent ne tient pas 4,5 de contraste en texte sur le papier (charte, § 8) :
+     les liens sont à l'encre, soulignés d'un filet d'accent. */
+  a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  section { padding-top: 28px; }
+  section + section { border-top: 1px solid var(--line); margin-top: 36px; }
+  h1 { font-size: 24px; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 16px; margin: 22px 0 6px; }
+  p, ul { margin: 6px 0; }
+  ul { padding-left: 20px; }
+  .date { color: var(--ink-soft); font-size: 13px; margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Langue / Taal / Language / Sprache">
+  <a href="#fr" lang="fr">Français</a>
+  <a href="#nl" lang="nl">Nederlands</a>
+  <a href="#en" lang="en">English</a>
+  <a href="#de" lang="de">Deutsch</a>
+</nav>
+
+<section id="fr" lang="fr">
+<h1>Politique de confidentialité — Outils DB Multi</h1>
+<p class="date">Mise à jour le 5 décembre 2026</p>
+<p>Outils DB Multi est une extension de navigateur développée par Auren pour l'usage de ses équipes. Elle réunit huit outils qui travaillent sur les bases Odoo d'un cabinet comptable, avec la session et les droits de la personne connectée.</p>
+<h2>Données traitées</h2>
+<ul>
+  <li>La liste des bases et leurs étiquettes, lues sur le portail odoo.com.</li>
+  <li>Dans les bases Odoo : nombres de pièces par journal et par statut, dates de clôture et de verrouillage, chiffre d'affaires des comptes 70, raisons sociales, numéros d'entreprise, langues installées.</li>
+  <li>Dans AdminPulse : le statut actif ou inactif des relations et leurs identifiants de rapprochement.</li>
+  <li>Les sauvegardes complètes des bases choisies, téléchargées sur le poste de l'utilisateur.</li>
+</ul>
+<h2>Où vont ces données</h2>
+<p>Elles circulent uniquement entre le navigateur de l'utilisateur, le portail odoo.com, ses bases Odoo et AdminPulse. Aucune donnée n'est transmise à l'éditeur de l'extension ni à un tiers. Aucun autre serveur n'est interrogé.</p>
+<h2>Ce qui est conservé sur le poste</h2>
+<p>Dans le stockage local du navigateur : les listes de bases, les résultats et leur historique, les réglages, les journaux des écritures. Les identifiants des bases hébergées hors Odoo Online, si l'utilisateur en saisit, y sont enregistrés sans chiffrement. Les sauvegardes sont enregistrées dans le dossier de téléchargement choisi par l'utilisateur.</p>
+<h2>Sessions et requêtes</h2>
+<p>Les jetons de session d'AdminPulse et les jetons de téléchargement d'Odoo sont lus le temps des appels, gardés en mémoire et jamais enregistrés ni transmis ailleurs qu'au service qui les a émis. Les requêtes vers odoo.com ne sont observées que pendant la capture du lien de téléchargement ou pendant le téléchargement d'une sauvegarde, et le relevé reste sur le poste.</p>
+<h2>Ce qui n'est pas fait</h2>
+<p>Aucune publicité, aucune mesure d'audience, aucun profilage. Les données ne sont ni vendues ni utilisées à une autre fin que les fonctions décrites.</p>
+<h2>Suppression</h2>
+<p>Désinstaller l'extension supprime toutes les données qu'elle conserve dans le navigateur. Les sauvegardes et exports déjà téléchargés restent sur le poste, sous la responsabilité de l'utilisateur.</p>
+<h2>Contact</h2>
+<p>Auren — Avenue Franklin Roosevelt 104 bte 6, B-1330 Rixensart, Belgique — tél. +32 2 242 48 74<br>e-mail : <a href="mailto:odoo@moore.be">odoo@moore.be</a></p>
+</section>
+
+<section id="nl" lang="nl">
+<h1>Privacybeleid — Outils DB Multi</h1>
+<p class="date">Bijgewerkt op 5 december 2026</p>
+<p>Outils DB Multi is een browserextensie die Auren ontwikkelt voor gebruik door zijn teams. Ze brengt acht hulpmiddelen samen die werken op de Odoo-databases van een boekhoudkantoor, met de sessie en de rechten van de aangemelde persoon.</p>
+<h2>Verwerkte gegevens</h2>
+<ul>
+  <li>De lijst van databases en hun labels, gelezen op het portaal odoo.com.</li>
+  <li>In de Odoo-databases: aantallen boekingen per dagboek en per status, afsluit- en vergrendelingsdata, omzet van de rekeningen 70, namen, ondernemingsnummers, geïnstalleerde talen.</li>
+  <li>In AdminPulse: de actieve of inactieve status van de relaties en hun koppelingsgegevens.</li>
+  <li>De volledige back-ups van de gekozen databases, gedownload op de computer van de gebruiker.</li>
+</ul>
+<h2>Waar deze gegevens naartoe gaan</h2>
+<p>Ze circuleren uitsluitend tussen de browser van de gebruiker, het portaal odoo.com, zijn Odoo-databases en AdminPulse. Er worden geen gegevens doorgegeven aan de uitgever van de extensie of aan derden. Er wordt geen andere server bevraagd.</p>
+<h2>Wat op de computer bewaard wordt</h2>
+<p>In de lokale opslag van de browser: de lijsten van databases, de resultaten en hun geschiedenis, de instellingen, de logboeken van de schrijfacties. Aanmeldgegevens van databases buiten Odoo Online worden er, als de gebruiker ze invoert, onversleuteld bewaard. De back-ups worden opgeslagen in de downloadmap die de gebruiker kiest.</p>
+<h2>Sessies en verzoeken</h2>
+<p>Sessietokens van AdminPulse en downloadtokens van Odoo worden gelezen voor de duur van de oproepen, in het geheugen gehouden en nooit opgeslagen of doorgegeven aan een andere dienst dan de uitgevende. Verzoeken naar odoo.com worden alleen bekeken tijdens het opnemen van de downloadlink of tijdens het downloaden van een back-up, en het verslag blijft op de computer.</p>
+<h2>Wat niet gebeurt</h2>
+<p>Geen reclame, geen publieksmeting, geen profilering. De gegevens worden niet verkocht en niet gebruikt voor een ander doel dan de beschreven functies.</p>
+<h2>Verwijdering</h2>
+<p>De extensie verwijderen wist alle gegevens die ze in de browser bewaart. Al gedownloade back-ups en exports blijven op de computer, onder de verantwoordelijkheid van de gebruiker.</p>
+<h2>Contact</h2>
+<p>Auren — Avenue Franklin Roosevelt 104 bus 6, B-1330 Rixensart, België — tel. +32 2 242 48 74<br>e-mail: <a href="mailto:odoo@moore.be">odoo@moore.be</a></p>
+</section>
+
+<section id="en" lang="en">
+<h1>Privacy policy — Outils DB Multi</h1>
+<p class="date">Updated 5 December 2026</p>
+<p>Outils DB Multi is a browser extension developed by Auren for use by its teams. It brings together eight tools that work on an accounting firm's Odoo databases, with the session and rights of the signed-in person.</p>
+<h2>Data processed</h2>
+<ul>
+  <li>The list of databases and their tags, read on the odoo.com portal.</li>
+  <li>In the Odoo databases: numbers of entries per journal and status, closing and lock dates, revenue of the 70 accounts, company names, company numbers, installed languages.</li>
+  <li>In AdminPulse: the active or inactive status of relations and their matching identifiers.</li>
+  <li>Full backups of the chosen databases, downloaded to the user's computer.</li>
+</ul>
+<h2>Where the data goes</h2>
+<p>It travels only between the user's browser, the odoo.com portal, their Odoo databases and AdminPulse. No data is sent to the extension's publisher or to any third party. No other server is contacted.</p>
+<h2>What is kept on the computer</h2>
+<p>In the browser's local storage: database lists, results and their history, settings, logs of the writes made. Credentials for databases hosted outside Odoo Online, if the user enters any, are stored there unencrypted. Backups are saved in the download folder chosen by the user.</p>
+<h2>Sessions and requests</h2>
+<p>AdminPulse session tokens and Odoo download tokens are read for the duration of the calls, kept in memory and never stored or sent anywhere other than the service that issued them. Requests to odoo.com are only observed while capturing the download link or while downloading a backup, and the record stays on the computer.</p>
+<h2>What is not done</h2>
+<p>No advertising, no analytics, no profiling. The data is not sold and not used for any purpose other than the functions described.</p>
+<h2>Deletion</h2>
+<p>Uninstalling the extension deletes all data it keeps in the browser. Backups and exports already downloaded stay on the computer, under the user's responsibility.</p>
+<h2>Contact</h2>
+<p>Auren — Avenue Franklin Roosevelt 104 box 6, B-1330 Rixensart, Belgium — tel. +32 2 242 48 74<br>email: <a href="mailto:odoo@moore.be">odoo@moore.be</a></p>
+</section>
+
+<section id="de" lang="de">
+<h1>Datenschutzerklärung — Outils DB Multi</h1>
+<p class="date">Aktualisiert am 5. Dezember 2026</p>
+<p>Outils DB Multi ist eine Browsererweiterung, die Auren für seine Teams entwickelt. Sie vereint acht Werkzeuge, die mit den Odoo-Datenbanken einer Kanzlei arbeiten, mit der Sitzung und den Rechten der angemeldeten Person.</p>
+<h2>Verarbeitete Daten</h2>
+<ul>
+  <li>Die Liste der Datenbanken und ihre Stichwörter, gelesen im Portal odoo.com.</li>
+  <li>In den Odoo-Datenbanken: Anzahl der Buchungen je Journal und Status, Abschluss- und Sperrdaten, Umsatz der Konten 70, Firmennamen, Unternehmensnummern, installierte Sprachen.</li>
+  <li>In AdminPulse: der aktive oder inaktive Status der Beziehungen und ihre Zuordnungsmerkmale.</li>
+  <li>Vollständige Sicherungen der gewählten Datenbanken, auf den Rechner des Benutzers heruntergeladen.</li>
+</ul>
+<h2>Wohin die Daten gehen</h2>
+<p>Sie fließen ausschließlich zwischen dem Browser des Benutzers, dem Portal odoo.com, seinen Odoo-Datenbanken und AdminPulse. Es werden keine Daten an den Herausgeber der Erweiterung oder an Dritte übermittelt. Kein anderer Server wird abgefragt.</p>
+<h2>Was auf dem Rechner gespeichert wird</h2>
+<p>Im lokalen Speicher des Browsers: Listen der Datenbanken, Ergebnisse und ihr Verlauf, Einstellungen, Protokolle der Schreibvorgänge. Zugangsdaten für Datenbanken außerhalb von Odoo Online werden, sofern der Benutzer sie eingibt, dort unverschlüsselt gespeichert. Sicherungen werden im vom Benutzer gewählten Download-Ordner abgelegt.</p>
+<h2>Sitzungen und Anfragen</h2>
+<p>Sitzungstoken von AdminPulse und Download-Token von Odoo werden für die Dauer der Aufrufe gelesen, im Speicher gehalten und nie gespeichert oder an einen anderen Dienst als den ausstellenden übermittelt. Anfragen an odoo.com werden nur während der Erfassung des Download-Links oder während des Herunterladens einer Sicherung beobachtet, und die Aufzeichnung bleibt auf dem Rechner.</p>
+<h2>Was nicht geschieht</h2>
+<p>Keine Werbung, keine Reichweitenmessung, kein Profiling. Die Daten werden weder verkauft noch für andere Zwecke als die beschriebenen Funktionen verwendet.</p>
+<h2>Löschung</h2>
+<p>Das Deinstallieren der Erweiterung löscht alle Daten, die sie im Browser speichert. Bereits heruntergeladene Sicherungen und Exporte bleiben auf dem Rechner, in der Verantwortung des Benutzers.</p>
+<h2>Kontakt</h2>
+<p>Auren — Avenue Franklin Roosevelt 104 Bfk. 6, B-1330 Rixensart, Belgien — Tel. +32 2 242 48 74<br>E-Mail: <a href="mailto:odoo@moore.be">odoo@moore.be</a></p>
+</section>
+</main>
+</body>
+</html>
